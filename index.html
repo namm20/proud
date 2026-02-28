@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Sweet Treat for My Hardworker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="custom-alert" class="alert-overlay hidden">
+        <div class="alert-box">
+            <p id="alert-msg"></p>
+            <button class="btn" onclick="closeAlert()">Yay! ❤️</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <div id="step1" class="card">
+            <h1>Welcome backk! ✨</h1>
+            <p>Take a deep breath. The hard part of the day is over.</p>
+            <button class="btn" onclick="nextStep(2)">Next →</button>
+        </div>
+
+        <div id="step2" class="card hidden">
+            <h1>For You... 🍰</h1>
+            <p>You worked your ass off today, and I'm so proud of you. Here is something sweet to recharge your soul.</p>
+            <button class="btn" onclick="nextStep(3)">See Menu</button>
+        </div>
+
+        <div id="step3" class="card hidden">
+            <h1>Pick your treat</h1>
+            <div class="menu-grid">
+                <div class="menu-item" onclick="startEating('🍰', 'Cake')">🍰<span>Cake</span></div>
+                <div class="menu-item" onclick="startEating('🥐', 'Pastry')">🥐<span>Pastry</span></div>
+                <div class="menu-item" onclick="startEating('🍫', 'Chocolate')">🍫<span>Chocolate</span></div>
+                <div class="menu-item" onclick="startEating('🍩', 'Donut')">🍩<span>Donut</span></div>
+            </div>
+        </div>
+
+        <div id="step4" class="card hidden">
+            <p id="feed-text">Lovely, come here and open ur mouth... let me feed you!</p>
+            <div id="eating-zone">🍰</div>
+            <div class="progress-dots">
+                <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            </div>
+            <button class="btn" id="eat-btn" onclick="takeBite()">Click to eat</button>
+        </div>
+
+        <div id="step5" class="card hidden">
+            <h1>Catch the Love! 💖</h1>
+            <p>You did so well today. Tap the falling hearts to see why you're amazing!</p>
+            <div id="game-canvas"></div>
+            <p id="score-text">Caught: 0/5</p>
+        </div>
+
+        <div id="step6" class="card hidden">
+            <div class="teddy">🧸</div>
+            <h1>Good boyy!</h1>
+            <p>I'm so proud of how hard you work. Now, rest those eyes and take a hug.</p>
+            <p class="hug-emoji">🫂💖✨</p>
+            <button class="btn" onclick="location.reload()">Start Over? 😊</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
